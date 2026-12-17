@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-17",
+ "seq": 2,
+ "sealed_at_utc": "2026-12-17T15:35:52Z",
+ "previous_seal_sha256": "3c548c02449b0a743a163cd76746e3bf4680670fc39f40babd21bd711ac426e8",
+ "event_count": 14,
+ "leaves": [
+  "d6d37a72e93ae4d8787e84649d9a956865494dad076fdc59776266eb8430fb52",
+  "fb7267e05de3565b22c6c7721f7a3e7cf4e32545cf49087002d4e0520756072a",
+  "021f03fda9d7100e63afa10f27013ef5cd537f9f166bd5ae4c32ff98f28b2742",
+  "15869573b8f790600ebc72fb69806b8ce6a95915ada1e6b2e4a63115a30582a0",
+  "a565b532c01351ca512e15e5e7294ee22802d411813c28dd89b4dea2e9c63e50",
+  "628dae5e33b7040dd74d0032ed4af359e580292d17f292d73e396e12b0feb9ec",
+  "5db7ec151a8d81369ed728efa2d6f6b35519565b35837a7cceba1a7f5d2fa3fc",
+  "0d34a5bc50bc412b947c7722b2255f19c58ba58f7abb57ab892277dc5983c7ee",
+  "d2e24db27e80f4633fd4eefa346518f7d02e8e2ec9888c9f55a16ce4d1ec2ae5",
+  "b62911dd5e923a54e4b8d5b1eb3feaec013ad12f23b418dd79116477dcf47793",
+  "3dcef2fcf8b390da539f998096be9412f677b86921fe3fb32109a695a6663052",
+  "6d2ccce4b7116e676fa0cdcb398116bf0cf66f9e44980aafd1c6a0d09e8aac7f",
+  "f3687aeeb2d98706e23a26890e4922de6f0a42294115df2cf4680a399f898319",
+  "2447c042e599c088e631e34a11f54d2f163112706a479f50540142560303f38b"
+ ],
+ "leaves_digest": "8cbf19071a410c5052f5b56b93956a224ba31ba688f3dea249f32fb286877e87",
+ "scheme": "Each leaf is SHA-256 of (salt + newline + compact JSON of one record with sorted keys). Records are entry fills (trade, ticker, side, time_utc, price), brackets sent to the broker (stop, target), later stop or target moves, program closes and cancels, and the running broker fill count. Records and salts are published after the close, so anyone can recompute every leaf.",
+ "never_in_any_record": "share counts, position sizes, entry rules, strategy names, order ids, account data, dollar results"
+}
