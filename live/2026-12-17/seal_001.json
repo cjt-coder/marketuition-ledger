@@ -1,0 +1,16 @@
+{
+ "date": "2026-12-17",
+ "seq": 1,
+ "sealed_at_utc": "2026-12-17T15:18:33Z",
+ "previous_seal_sha256": null,
+ "event_count": 4,
+ "leaves": [
+  "021f03fda9d7100e63afa10f27013ef5cd537f9f166bd5ae4c32ff98f28b2742",
+  "a565b532c01351ca512e15e5e7294ee22802d411813c28dd89b4dea2e9c63e50",
+  "b62911dd5e923a54e4b8d5b1eb3feaec013ad12f23b418dd79116477dcf47793",
+  "6d2ccce4b7116e676fa0cdcb398116bf0cf66f9e44980aafd1c6a0d09e8aac7f"
+ ],
+ "leaves_digest": "8970ac81d123c45d512c5ecdfc56d4b517cc86d4082e26a1340f0e3adab37e92",
+ "scheme": "Each leaf is SHA-256 of (salt + newline + compact JSON of one fill event with sorted keys event, price, side, ticker, time_utc, trade). Events and salts are published after the close, so anyone can recompute every leaf and match it to this seal.",
+ "never_in_any_event": "share counts, position sizes, stops, targets, strategy names, order ids, account data"
+}
