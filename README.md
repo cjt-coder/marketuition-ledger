@@ -8,3 +8,5 @@ To check that a downloaded file has not changed since a given date: hash the fil
 
 ## Note, 2026-12-16
 The first manifest of 2026-12-16 (`manifests/2026-12-16.json`) lists different forward trade counts for six sessions than every later manifest (2026-11-16: 8 vs 5; 11-19: 8 vs 7; 11-25: 6 vs 5; 12-01: 4 vs 2; 12-04: 4 vs 2; 12-10: 5 vs 4), and its session digests do not match the later files. The later manifests agree with each other and with the forward record as published. All files are kept unchanged.
+
+Two manifests of 2026-12-17 (`manifests/2026-12-17T015804Z.json` and `manifests/2026-12-17T025116Z.json`) were taken down on 2026-12-18 because they described one strategy's rule. Their SHA-256 hashes stay in `HASHES.txt`, so any copy shown later can be checked against them.
