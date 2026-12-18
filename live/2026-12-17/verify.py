@@ -97,6 +97,6 @@ if rv.exists():
     if hidden:
         print('%d sealed records are not revealed' % len(hidden))
 else:
-    print('\nreveal.json is not published yet: the records stay sealed until after the close.')
+    print('\nNo records are opened here: the seals and their timestamps are checked above.')
 print('\nRESULT', 'PASS' if ok else 'FAIL')
 sys.exit(0 if ok else 1)

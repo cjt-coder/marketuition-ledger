@@ -12,9 +12,9 @@ The sealed records are:
 
 The first seal covers the day's first four entry fills, sealed while all four trades were open. After that, the program's record was checked every two minutes.
 
-After the close, `reveal.json` publishes every record with its salt. Nothing else is published: no share counts, position sizes, entry rules, strategy names, account data or dollar results.
+The records were opened here after the close on 2026-12-17 and taken down on 2026-12-18. The seals and their timestamps are unchanged. Nothing else is published: no share counts, position sizes, entry rules, strategy names, account data or dollar results.
 
 ## Check it yourself
-1. Records: `python3 verify.py` (standard library only) checks each seal's chain and digest, checks every timestamp against the seal's exact bytes, and, after the reveal, recomputes every record's hash and prints the first seal that held it. The timestamp check needs OpenSSL 3; macOS's built-in LibreSSL cannot check these replies.
+1. Records: `python3 verify.py` (standard library only) checks each seal's chain and digest, checks every timestamp against the seal's exact bytes, and, for any opened record, recomputes its hash and prints the first seal that held it. The timestamp check needs OpenSSL 3; macOS's built-in LibreSSL cannot check these replies.
 2. Timestamps by hand: `openssl ts -reply -in seal_001.digicert.tsr -text` prints the authority's time; `openssl ts -verify -data seal_001.json -in seal_001.digicert.tsr -CAfile /etc/ssl/cert.pem` checks the signature.
-3. Outcomes: compare the revealed stop and target levels with any public 1-minute price history for the day.
+3. Outcomes: for any opened record, compare its stop and target levels with public 1-minute price history for the day.
