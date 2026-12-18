@@ -11,3 +11,6 @@ The record itself stays private. If it is shown to a reviewer, every commitment 
 ## Check it yourself
 1. `python3 verify.py` (standard library only) checks the numbering, the chain, the timing and every timestamp against its seal's exact bytes. The timestamp check needs OpenSSL 3; macOS's built-in LibreSSL cannot check these replies.
 2. Timestamps by hand: `openssl ts -reply -in seal_0001.digicert.tsr -text` prints the authority's time; `openssl ts -verify -data seal_0001.json -in seal_0001.digicert.tsr -CAfile /etc/ssl/cert.pem` checks the signature.
+
+## Opened on 18 December
+This session's plans and model trades are opened in `open/opening.json`. The trading program's own execution records stay private: the opening lists them as hashes only, so the seals still show nothing was added, changed or dropped. To check the day yourself, follow [STEPS.md](STEPS.md).
