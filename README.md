@@ -11,5 +11,12 @@ The first manifest of 2026-12-16 (`manifests/2026-12-16.json`) lists different f
 
 Two manifests of 2026-12-17 (`manifests/2026-12-17T015804Z.json` and `manifests/2026-12-17T025116Z.json`) were taken down on 2026-12-18 because they described one strategy's rule. Their SHA-256 hashes stay in `HASHES.txt`, so any copy shown later can be checked against them.
 
+## Note, 2026-12-19
+From `manifests/2026-12-17T200605Z.json` on, six sessions list more forward trades than before (2026-11-16: 9 vs 5; 11-19: 8 vs 7; 11-25: 6 vs 5; 12-01: 4 vs 2; 12-04: 4 vs 2; 12-10: 6 vs 4). On 17 December I added the second unit and the same-minute add to the record, with their 12 trades back to 16 November. The release history on the site lists them by session. The very first manifest had already included the second unit; the manifests from 2026-12-16T225748Z to 2026-12-17T112535Z left it out. That accounts for the six differences in the note of 16 December.
+
+`manifests/2026-12-17T112535Z.json` was live for part of 17 December. The site's release list leaves it out, because the next release was built from the manifest before it.
+
+`HASHES.txt` had no lines for the seven manifests from 2026-12-17T112535Z to 2026-12-19T003603Z. I added them on 19 December. The commit history shows when each manifest first appeared here.
+
 ## Rule change from 2026-12-21
 From the session of 21 December 2026, the portfolio record counts C the way the Lab books it: half out at the first target, the other half held until its stop trades or the session closes. Earlier sessions stay as published. The note and its two timestamps, made on 18 December 2026, are in `rules/`.
