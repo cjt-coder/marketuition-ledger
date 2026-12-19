@@ -17,6 +17,10 @@ From `manifests/2026-12-17T200605Z.json` on, six sessions list more forward trad
 `manifests/2026-12-17T112535Z.json` was live for part of 17 December. The site's release list leaves it out, because the next release was built from the manifest before it.
 
 `HASHES.txt` had no lines for the seven manifests from 2026-12-17T112535Z to 2026-12-19T003603Z. I added them on 19 December. The commit history shows when each manifest first appeared here.
+## Three strategies added for 2026-12-21
+From the session of 21 December 2026, three Tesla strategies join the portfolio record: Tesla pullback, Tesla new high and Tesla new low. I fixed their rules and added them to the trading program on 19 December. `rules/three-strategies-from-2026-12-21.md` holds the SHA-256 of each rule file, with two timestamps.
+
+The Development and Held-out results on the site now include them. The Live results do not change. Their trades from 6 November to 18 December 2026, counted before they joined, are listed on the site as "Before joining" and never count as Live.
 
 ## Rule change from 2026-12-21
 From the session of 21 December 2026, the portfolio record counts C the way the Lab books it: half out at the first target, the other half held until its stop trades or the session closes. Earlier sessions stay as published. The note and its two timestamps, made on 18 December 2026, are in `rules/`.
