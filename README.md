@@ -12,4 +12,4 @@ The first manifest of 2026-12-16 (`manifests/2026-12-16.json`) lists different f
 Two manifests of 2026-12-17 (`manifests/2026-12-17T015804Z.json` and `manifests/2026-12-17T025116Z.json`) were taken down on 2026-12-18 because they described one strategy's rule. Their SHA-256 hashes stay in `HASHES.txt`, so any copy shown later can be checked against them.
 
 ## Rule change from 2026-12-21
-From the session of 21 December 2026, the portfolio record counts C the way the Lab books it: half out at the first target, the rest held to the 4:00 PM ET close. Earlier sessions stay as published. The note and its two timestamps, made on 18 December 2026, are in `rules/`.
+From the session of 21 December 2026, the portfolio record counts C the way the Lab books it: half out at the first target, the other half held until its stop trades or the session closes. Earlier sessions stay as published. The note and its two timestamps, made on 18 December 2026, are in `rules/`.
