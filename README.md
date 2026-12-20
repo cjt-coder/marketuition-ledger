@@ -25,6 +25,10 @@ The Development and Held-out results on the site now include them. The Live resu
 From the same session one more Tesla strategy joins the portfolio record: Tesla failed breakout, a short that trades only after a rising month. I fixed its rule on 19 December 2026 and added it to the trading program on 20 December 2026 (UTC). `rules/tesla-failed-breakout-from-2026-12-21.md` holds the SHA-256 of its rule file, with two timestamps.
 
 The Development and Held-out results on the site now include it, and 35 Tesla new low trades that came later on the same days no longer count. The Live results do not change.
+## A holiday change, a second Tesla unit and Index trend, from 2026-12-21
+From the same session the portfolio record changes in three more ways. The holiday line buys only the funds my own cash covers (`rules/holiday-line-own-cash-from-2026-12-21.md`). The four Tesla strategies carry a second unit on some days (`rules/tesla-second-unit-from-2026-12-21.md`). Index trend joins: a strategy on four index funds, two of them at half a unit (`rules/index-trend-from-2026-12-21.md`). I added the last two to the trading program on 20 December 2026 (UTC). Each note holds the SHA-256 of its rule file, with two timestamps.
+
+The Development and Held-out results on the site now include all three changes. I had seen those results before I made the changes. The Live results do not change.
 
 ## Rule change from 2026-12-21
 From the session of 21 December 2026, the portfolio record counts C the way the Lab books it: half out at the first target, the other half held until its stop trades or the session closes. Earlier sessions stay as published. The note and its two timestamps, made on 18 December 2026, are in `rules/`.
