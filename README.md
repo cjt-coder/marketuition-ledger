@@ -21,6 +21,10 @@ From `manifests/2026-12-17T200605Z.json` on, six sessions list more forward trad
 From the session of 21 December 2026, three Tesla strategies join the portfolio record: Tesla pullback, Tesla new high and Tesla new low. I fixed their rules and added them to the trading program on 19 December. `rules/three-strategies-from-2026-12-21.md` holds the SHA-256 of each rule file, with two timestamps.
 
 The Development and Held-out results on the site now include them. The Live results do not change. Their trades from 6 November to 18 December 2026, counted before they joined, are listed on the site as "Before joining" and never count as Live.
+## A fourth Tesla strategy added for 2026-12-21
+From the same session one more Tesla strategy joins the portfolio record: Tesla failed breakout, a short that trades only after a rising month. I fixed its rule on 19 December 2026 and added it to the trading program on 20 December 2026 (UTC). `rules/tesla-failed-breakout-from-2026-12-21.md` holds the SHA-256 of its rule file, with two timestamps.
+
+The Development and Held-out results on the site now include it, and 35 Tesla new low trades that came later on the same days no longer count. The Live results do not change.
 
 ## Rule change from 2026-12-21
 From the session of 21 December 2026, the portfolio record counts C the way the Lab books it: half out at the first target, the other half held until its stop trades or the session closes. Earlier sessions stay as published. The note and its two timestamps, made on 18 December 2026, are in `rules/`.
