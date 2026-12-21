@@ -29,6 +29,10 @@ The Development and Held-out results on the site now include it, and 35 Tesla ne
 From the same session the portfolio record changes in three more ways. The holiday line buys only the funds my own cash covers (`rules/holiday-line-own-cash-from-2026-12-21.md`). The four Tesla strategies carry a second unit on some days (`rules/tesla-second-unit-from-2026-12-21.md`). Index trend joins: a strategy on four index funds, two of them at half a unit (`rules/index-trend-from-2026-12-21.md`). I added the last two to the trading program on 20 December 2026 (UTC). Each note holds the SHA-256 of its rule file, with two timestamps.
 
 The Development and Held-out results on the site now include all three changes. I had seen those results before I made the changes. The Live results do not change.
+## Tesla late high and two add-ons, from 2026-12-21
+From the same session three more strategies join the portfolio record. Tesla late high buys a new high of the day in the early afternoon (`rules/tesla-late-high-from-2026-12-21.md`). Two add-ons buy again after a dip trade (`rules/two-dip-add-ons-from-2026-12-21.md`). I added all three to the trading program on 21 December 2026 (UTC). Each note holds the SHA-256 of its rule files, with two timestamps.
+
+The Development and Held-out results on the site now include them. I had seen those results before I made the change. The Live results do not change.
 
 ## Rule change from 2026-12-21
 From the session of 21 December 2026, the portfolio record counts C the way the Lab books it: half out at the first target, the other half held until its stop trades or the session closes. Earlier sessions stay as published. The note and its two timestamps, made on 18 December 2026, are in `rules/`.
