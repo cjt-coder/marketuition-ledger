@@ -43,6 +43,10 @@ From the same session my trading program places the Same-minute add, and the rec
 From the same session one more strategy joins the portfolio record. Index failed comeback sells an index fund short after an early drop, a climb back and a new turn down (`rules/index-failed-comeback-from-2026-12-22.md`). I added it to the trading program on 22 December 2026 (UTC), before the session.
 
 The next release of the site will add it to the Development and Held-out results. I had seen those results before I made the change. The Live results do not change.
+## Two new day trades, and a smaller size for Index trend on some days, from 2026-12-22
+From the same session two more day trades join the portfolio record. Tesla turn day trades Tesla in the early afternoon on a day that turns, with a second unit when the first one works. Gap day long buys SPY or QQQ on a day that opens well up. Index trend, with its second unit, keeps its size only on days when the fund opens well up, and trades half as much on all other days. The note is `rules/day-trades-and-index-trend-days-from-2026-12-22.md`. I made the change in the trading program on 22 December 2026 (UTC), before the session.
+
+A later release of the site will put both changes into the Development and Held-out results. I had seen those results before I made the change. The Live results do not change.
 
 ## Rule change from 2026-12-21
 From the session of 21 December 2026, the portfolio record counts C the way the Lab books it: half out at the first target, the other half held until its stop trades or the session closes. Earlier sessions stay as published. The note and its two timestamps, made on 18 December 2026, are in `rules/`.
