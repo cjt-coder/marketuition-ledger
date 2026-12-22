@@ -33,6 +33,16 @@ The Development and Held-out results on the site now include all three changes. 
 From the same session three more strategies join the portfolio record. Tesla late high buys a new high of the day in the early afternoon (`rules/tesla-late-high-from-2026-12-21.md`). Two add-ons buy again after a dip trade (`rules/two-dip-add-ons-from-2026-12-21.md`). I added all three to the trading program on 21 December 2026 (UTC). Each note holds the SHA-256 of its rule files, with two timestamps.
 
 The Development and Held-out results on the site now include them. I had seen those results before I made the change. The Live results do not change.
+## Three add-ons and a second unit, from 2026-12-22
+Four new parts join the portfolio record. Three are add-ons that put a second trade beside an open one: a morning short, a Tesla new high trade or a QQQ morning trade (`rules/three-add-ons-from-2026-12-22.md`). The fourth is a second unit on some Index trend shorts (`rules/index-trend-second-unit-from-2026-12-22.md`). I added them to the trading program on 21 December 2026 (UTC), after the close. The notes hold the SHA-256 of their rule files, each with two timestamps.
+
+The Development and Held-out results on the site now include them. I had seen those results before I made the change. The Live results do not change.
+## The Same-minute add, from 2026-12-22
+From the same session my trading program places the Same-minute add, and the record counts it the way the program trades it (`rules/same-minute-add-from-2026-12-22.md`). Earlier sessions stay as published.
+## Index failed comeback, from 2026-12-22
+From the same session one more strategy joins the portfolio record. Index failed comeback sells an index fund short after an early drop, a climb back and a new turn down (`rules/index-failed-comeback-from-2026-12-22.md`). I added it to the trading program on 22 December 2026 (UTC), before the session.
+
+The next release of the site will add it to the Development and Held-out results. I had seen those results before I made the change. The Live results do not change.
 
 ## Rule change from 2026-12-21
 From the session of 21 December 2026, the portfolio record counts C the way the Lab books it: half out at the first target, the other half held until its stop trades or the session closes. Earlier sessions stay as published. The note and its two timestamps, made on 18 December 2026, are in `rules/`.
