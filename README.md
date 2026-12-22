@@ -53,6 +53,10 @@ The Development and Held-out results on the site now include the changes of 22 D
 From this release on I spread each strategy's costs evenly over its trades of a period. Daily results move by hundredths of an R and period totals stay. The Live total through 21 December reads +59.86 R instead of +59.85 R for that reason only.
 
 From the session of 22 December on, a session's digest also covers a random key that I keep. It proves that the session's rows were fixed at that time and gives nothing away about them. I can hand out the key and the rows of a session later, and `python3 -I verify.py --session DATE FILE` checks them against the digest.
+## One changed condition of Index failed comeback, from 2026-12-23
+Index failed comeback may now also trade while Tesla turn day, its second unit or Gap day long is open on another ticker. Until now it traded only while nothing else was open. The note is `rules/index-failed-comeback-beside-day-trades-from-2026-12-23.md`. I made the change in the trading program on 22 December 2026, after the close and before the session.
+
+A later release of the site will put the change into the Development and Held-out results. The Live results do not change.
 
 ## Rule change from 2026-12-21
 From the session of 21 December 2026, the portfolio record counts C the way the Lab books it: half out at the first target, the other half held until its stop trades or the session closes. Earlier sessions stay as published. The note and its two timestamps, made on 18 December 2026, are in `rules/`.
