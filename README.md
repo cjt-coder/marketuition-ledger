@@ -57,6 +57,10 @@ From the session of 22 December on, a session's digest also covers a random key 
 Index failed comeback may now also trade while Tesla turn day, its second unit or Gap day long is open on another ticker. Until now it traded only while nothing else was open. The note is `rules/index-failed-comeback-beside-day-trades-from-2026-12-23.md`. I made the change in the trading program on 22 December 2026, after the close and before the session.
 
 A later release of the site will put the change into the Development and Held-out results. The Live results do not change.
+## Correction of 2026-12-22
+From this release on, two earlier sessions list one more forward trade than before: 2026-11-23 (3 vs 2) and 2026-12-16 (2 vs 1). Both trades belong to Short continuation add and both were losses, -1.03 R each after the site's costs. A daily script had not linked them to their parent trades, so they were missing from the record. I found the gap by comparing the site's rows with a second replay of the same rules.
+
+The Live total through 21 December moves from +59.86 R to +57.80 R, and the total of all years from +3,617.57 R to +3,615.51 R. The digests of these two sessions change with it. The manifest lists them under `corrections`, by strategy, session and the trade's number in that session. The earlier manifests stay here unchanged.
 
 ## Rule change from 2026-12-21
 From the session of 21 December 2026, the portfolio record counts C the way the Lab books it: half out at the first target, the other half held until its stop trades or the session closes. Earlier sessions stay as published. The note and its two timestamps, made on 18 December 2026, are in `rules/`.
