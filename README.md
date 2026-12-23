@@ -61,6 +61,10 @@ A later release of the site will put the change into the Development and Held-ou
 From this release on, two earlier sessions list one more forward trade than before: 2026-11-23 (3 vs 2) and 2026-12-16 (2 vs 1). Both trades belong to Short continuation add and both were losses, -1.03 R each after the site's costs. A daily script had not linked them to their parent trades, so they were missing from the record. I found the gap by comparing the site's rows with a second replay of the same rules.
 
 The Live total through 21 December moves from +59.86 R to +57.80 R, and the total of all years from +3,617.57 R to +3,615.51 R. The digests of these two sessions change with it. The manifest lists them under `corrections`, by strategy, session and the trade's number in that session. The earlier manifests stay here unchanged.
+## Same-day options beside index trades, from 2026-12-23
+My trading program may now buy an option beside some of the book's trades on SPY, QQQ and IWM. It expires the same day and is sold when the trade gets out. The note is `rules/same-day-options-from-2026-12-23.md`. It says how the record will count these options. I made the change in the trading program on 23 December 2026 (UTC), after the close of 22 December and before the session.
+
+The site does not show the options yet. A later release adds them.
 
 ## Rule change from 2026-12-21
 From the session of 21 December 2026, the portfolio record counts C the way the Lab books it: half out at the first target, the other half held until its stop trades or the session closes. Earlier sessions stay as published. The note and its two timestamps, made on 18 December 2026, are in `rules/`.
