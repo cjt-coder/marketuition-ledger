@@ -65,6 +65,10 @@ The Live total through 21 December moves from +59.86 R to +57.80 R, and the tota
 My trading program may now buy an option beside some of the book's trades on SPY, QQQ and IWM. It expires the same day and is sold when the trade gets out. The note is `rules/same-day-options-from-2026-12-23.md`. It says how the record will count these options. I made the change in the trading program on 23 December 2026 (UTC), after the close of 22 December and before the session.
 
 The site does not show the options yet. A later release adds them.
+## Index trend buys on fewer days, from 2026-12-24
+From the session of 24 December 2026 Index trend buys only on days when its fund opens well up. Its shorts do not change. The note is `rules/index-trend-buys-on-fewer-days-from-2026-12-24.md`. That Thursday closes early and Index trend never trades on such a day, so the first session the change can touch is Monday 28 December 2026.
+
+A later release of the site will put the change into the Development and Held-out results. I had seen those results before I made the change. The Live results do not change.
 
 ## Rule change from 2026-12-21
 From the session of 21 December 2026, the portfolio record counts C the way the Lab books it: half out at the first target, the other half held until its stop trades or the session closes. Earlier sessions stay as published. The note and its two timestamps, made on 18 December 2026, are in `rules/`.
