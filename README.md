@@ -70,5 +70,15 @@ From the session of 24 December 2026 Index trend buys only on days when its fund
 
 A later release of the site will put the change into the Development and Held-out results. I had seen those results before I made the change. The Live results do not change.
 
+## Amazon failed breakdown, from 2026-12-28
+From this session one more strategy joins the portfolio record. Amazon failed breakdown buys Amazon after a narrowing pattern breaks down and the break fails (`rules/amazon-failed-breakdown-from-2026-12-28.md`). I added it to the trading program before the session.
+
+The next release of the site will add it to the Development and Held-out results. I had seen those results before I made the change. The Live results do not change.
+
+## MDY leaves the day trades, and DIA pays its real costs, from 2026-12-28
+From the session of 28 December 2026 the book no longer buys or sells shares of MDY by day, because its orders cost about 23 cents a share and the record charged two. Some of its signals can buy a same-day option on IWM instead. The note is `rules/mdy-leaves-the-day-trades-from-2026-12-28.md`.
+
+The next release of the site takes MDY's day trades out of the Development and Held-out results and charges DIA 0.005% of the share price on top of the two cents. I had seen those results before I made the change. The Live results through 24 December stay as published.
+
 ## Rule change from 2026-12-21
 From the session of 21 December 2026, the portfolio record counts C the way the Lab books it: half out at the first target, the other half held until its stop trades or the session closes. Earlier sessions stay as published. The note and its two timestamps, made on 18 December 2026, are in `rules/`.
