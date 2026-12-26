@@ -80,5 +80,10 @@ From the session of 28 December 2026 the book no longer buys or sells shares of 
 
 The next release of the site takes MDY's day trades out of the Development and Held-out results and charges DIA 0.005% of the share price on top of the two cents. I had seen those results before I made the change. The Live results through 24 December stay as published.
 
+## Month-end short in two halves, from 2026-12-31
+From this session two more strategies join the portfolio record. Month-end short sells QQQ and IWM short on the last session of a month when SPY has done better than TLT in that month, and Month-end bounce add sells the second half on a bounce (`rules/month-end-short-from-2026-12-31.md`). Both go into the trading program before that session.
+
+The next release of the site will add them to the Development and Held-out results. I had seen those results before I made the change. The Live results do not change.
+
 ## Rule change from 2026-12-21
 From the session of 21 December 2026, the portfolio record counts C the way the Lab books it: half out at the first target, the other half held until its stop trades or the session closes. Earlier sessions stay as published. The note and its two timestamps, made on 18 December 2026, are in `rules/`.
