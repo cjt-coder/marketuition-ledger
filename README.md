@@ -85,5 +85,10 @@ From this session two more strategies join the portfolio record. Month-end short
 
 The next release of the site will add them to the Development and Held-out results. I had seen those results before I made the change. The Live results do not change.
 
+## Treasury auction day, from 2027-01-12
+From this session one more strategy joins the portfolio record. Treasury auction day buys TLT on days when the US Treasury sells 10-year notes or 30-year bonds, once the price breaks its high from the half hour before the sale closes (`rules/treasury-auction-day-from-2027-01-12.md`). It is already in the trading program.
+
+The next release of the site will add it to the Development and Held-out results. I had seen those results before I made the change. The Live results do not change.
+
 ## Rule change from 2026-12-21
 From the session of 21 December 2026, the portfolio record counts C the way the Lab books it: half out at the first target, the other half held until its stop trades or the session closes. Earlier sessions stay as published. The note and its two timestamps, made on 18 December 2026, are in `rules/`.
