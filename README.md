@@ -80,6 +80,11 @@ From the session of 28 December 2026 the book no longer buys or sells shares of 
 
 The next release of the site takes MDY's day trades out of the Development and Held-out results and charges DIA 0.005% of the share price on top of the two cents. I had seen those results before I made the change. The Live results through 24 December stay as published.
 
+## Overnight index trade, from 2026-12-29
+From this evening one more strategy joins the portfolio record. When SPY is above its 200-day average and SPY, QQQ or IWM finishes near the low of its day, Overnight index trade buys the weakest of the three with a put underneath, and sells at the next open (`rules/overnight-index-trade-from-2026-12-29.md`).
+
+The next release of the site will add it to the Development and Held-out results. I had seen those results before I made the change. The Live results do not change.
+
 ## Month-end short in two halves, from 2026-12-31
 From this session two more strategies join the portfolio record. Month-end short sells QQQ and IWM short on the last session of a month when SPY has done better than TLT in that month, and Month-end bounce add sells the second half on a bounce (`rules/month-end-short-from-2026-12-31.md`). Both go into the trading program before that session.
 
