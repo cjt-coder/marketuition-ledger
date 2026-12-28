@@ -1,0 +1,9 @@
+{
+ "date": "2026-12-28",
+ "seq": 1,
+ "sealed_at_utc": "2026-12-28T13:35:34Z",
+ "previous_seal_sha256": "afec1b7cadedaf44b91fafe35fbacc7a2aa68637fb3b937ff68bd4df9cc90d0c",
+ "commitment": "350cf1561c64a15d7a4c5820deeb2d6a9f8c86cb29cc001e48bbbada20866767",
+ "previous_session": "2026-12-24",
+ "scheme": "commitment = SHA-256 of (nonce, newline, root, newline, previous_seal_sha256 or \"none\"), where root is the SHA-256 of the sorted salted SHA-256 leaves of every record in the session record at that moment, one per line, and nonce is a fresh random value kept private. A seal is made every 30 seconds whether or not the record changed."
+}
