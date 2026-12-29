@@ -1,0 +1,7 @@
+{
+ "date": "2026-12-29",
+ "seq": 385,
+ "sealed_at_utc": "2026-12-29T16:48:04Z",
+ "previous_seal_sha256": "1f6e5cc2f96d403b5687dd6b621f32ba36388c82bc597050baa110c5e80d220a",
+ "commitment": "b9a8c1e6e15385fb94022e33739c4bc3a9be244af23c4760f0e27c2814014b65"
+}
