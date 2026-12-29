@@ -85,6 +85,11 @@ From this evening one more strategy joins the portfolio record. When SPY is abov
 
 The next release of the site will add it to the Development and Held-out results. I had seen those results before I made the change. The Live results do not change.
 
+## Late-day short, from 2026-12-29
+From this session one more strategy joins the portfolio record. When at least two of SPY, QQQ, IWM and DIA stand near the low of the day between 2:50 and 3:30 PM New York time, Late-day short sells them short with a tight stop and buys them back at 3:55 PM (`rules/late-day-short-from-2026-12-29.md`).
+
+The next release of the site will add it to the Development and Held-out results. I had seen those results before I made the change. The Live results do not change.
+
 ## Month-end short in two halves, from 2026-12-31
 From this session two more strategies join the portfolio record. Month-end short sells QQQ and IWM short on the last session of a month when SPY has done better than TLT in that month, and Month-end bounce add sells the second half on a bounce (`rules/month-end-short-from-2026-12-31.md`). Both go into the trading program before that session.
 
