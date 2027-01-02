@@ -95,6 +95,11 @@ From this session two more strategies join the portfolio record. Month-end short
 
 The next release of the site will add them to the Development and Held-out results. I had seen those results before I made the change. The Live results do not change.
 
+## Three related-company strategies, from 2027-01-04
+From this session Related companies, Second-order companies and Related companies, wider circle join the portfolio record. Shortly before the open they look for companies that stand far from their last close, and trade smaller companies tied to them in the same direction, from the opening auction to the closing auction (`rules/related-companies-from-2027-01-04.md`).
+
+The next release of the site will add them to the Development and Held-out results. I had seen those results before I made the change. The Live results do not change.
+
 ## Treasury auction day, from 2027-01-12
 From this session one more strategy joins the portfolio record. Treasury auction day buys TLT on days when the US Treasury sells 10-year notes or 30-year bonds, once the price breaks its high from the half hour before the sale closes (`rules/treasury-auction-day-from-2027-01-12.md`). It is already in the trading program.
 
