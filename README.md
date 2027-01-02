@@ -105,6 +105,11 @@ From this session Fund shorts joins the portfolio record. It sells closed-end fu
 
 The next release of the site will add it to the Development and Held-out results. I had seen those results before I made the change. The Live results do not change.
 
+## Lithium shorts, from 2027-01-04
+From this session Lithium shorts joins the portfolio record. It sells US lithium stocks short in the opening auction after lithium has fallen hard in China that day, and buys them back in the closing auction (`rules/lithium-shorts-from-2027-01-04.md`).
+
+The next release of the site will add it to the Development and Held-out results. I had seen those results before I made the change. The Live results do not change.
+
 ## Treasury auction day, from 2027-01-12
 From this session one more strategy joins the portfolio record. Treasury auction day buys TLT on days when the US Treasury sells 10-year notes or 30-year bonds, once the price breaks its high from the half hour before the sale closes (`rules/treasury-auction-day-from-2027-01-12.md`). It is already in the trading program.
 
